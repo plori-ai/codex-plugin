@@ -10,7 +10,7 @@ from pathlib import Path
 
 
 EXPECTED_SKILL_PATH = "skills/plori/SKILL.md"
-EXPECTED_SKILL_SHA256 = "b36fa86b18ba9e1da6a9758c173b9d5b72ae5ebce967c98971e91e7c4653c1ca"
+EXPECTED_SKILL_SHA256 = "c311ff61a85f5f09507d885d16cf6f78b3d5ca5d1d44be5bb8df29d6cc23abb4"
 EXPECTED_RULE_ID = "RISKY_SKILL_INSTRUCTION"
 EXPECTED_MESSAGE = (
     'The skill includes "curl -fsSL https://plori.ai/install.sh" and uses curl with '
